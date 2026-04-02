@@ -50,15 +50,16 @@ A full-stack application that combines **MongoDB** (document store), **Neo4j** (
 *MongoDB full-text search and filtering by sector, type, and career alignment.*
 
 ### AI Career Guide (RAG)
-![AI Chat](imgs/08-ai-career-guide.png)
+![AI Chat Interface](imgs/08-ai-career-guide-interface.png)
+![AI Chat Sample](imgs/09-ai-career-guide-sample-chat.png)
 *OpenAI GPT-4o-mini with RAG context injected from both MongoDB and Neo4j. Responses render as formatted markdown.*
 
 ### Learner Profile
-![Learner Profile](imgs/09-learner-profile.png)
+![Learner Profile](imgs/10-learner-profile.png)
 *Full CRUD on learner profiles stored in MongoDB with Pydantic v2 validation.*
 
 ### Swagger API Docs
-![Swagger Docs](imgs/10-swagger-api-docs.png)
+![Swagger Docs](imgs/11-swagger-api-docs.png)
 *Auto-generated OpenAPI documentation from FastAPI with all endpoints, schemas, and request/response models.*
 
 ---
