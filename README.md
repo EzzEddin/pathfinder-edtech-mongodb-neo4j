@@ -362,7 +362,7 @@ The seed script (`backend/db/seed.py`) populates both databases:
 - **6 financial aid resources** — Pell Grant, WIOA, state scholarships, GI Bill, employer tuition, and workforce grants
 - **8 career progression paths** (e.g., Data Analyst → Data Engineer → Data Scientist)
 - **3 program prerequisites** (e.g., LPN Diploma → LPN-to-RN Bridge)
-- **1 sample learner** — Alex Rivera
+- **1 sample learner** — Ezzeddin Abdullah
 
 The script is **idempotent** — it drops and recreates all data on each run.
 
